@@ -55,5 +55,5 @@ table.index = table.index.strftime("%a %d %b")
 table.columns = ["sky", "max °C", "normal max °C", "anomaly °C", "warmer than % of years",
                  "min °C", "rain mm", "rain chance %", "wind km/h"]
 st.dataframe(table.round(1), use_container_width=True)
-st.caption(f"{place.label} · {place.latitude:.2f}, {place.longitude:.2f} · built by "
-           "[KRoT55](https://github.com/KRoT55) · charts: pstyle")
+st.caption(f"{place.label} · {place.latitude:.2f}, {place.longitude:.2f}")
+st.caption("made by [KRoT55](https://github.com/KRoT55)")
